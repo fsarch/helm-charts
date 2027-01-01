@@ -381,6 +381,29 @@ entries:
     version: 0.0.0
   dashboard:
   - apiVersion: v2
+    appVersion: 0.1.5
+    created: "2027-01-01T19:54:48.396273339Z"
+    dependencies:
+    - name: fsarch-common
+      repository: file://../fsarch-common
+      version: 0.2.0
+    description: A Helm chart for deploying the fsarch dashboard
+    digest: 139245cb14e0b3cd0c91a138e4a46ef289bc2558d115b050b46182cf4a301ba3
+    home: https://github.com/fsarch
+    keywords:
+    - fsarch
+    - dashboard
+    - frontend
+    maintainers:
+    - name: fsarch
+    name: dashboard
+    sources:
+    - https://github.com/fsarch/dashboard
+    type: application
+    urls:
+    - https://github.com/fsarch/helm-charts/releases/download/dashboard-0.1.5/dashboard-0.1.5.tgz
+    version: 0.1.5
+  - apiVersion: v2
     appVersion: 0.1.4
     created: "2026-12-19T14:36:58.116825413Z"
     dependencies:
@@ -4062,4 +4085,4 @@ entries:
     urls:
     - https://github.com/fsarch/helm-charts/releases/download/tile-render-server-0.0.0/tile-render-server-0.0.0.tgz
     version: 0.0.0
-generated: "2026-12-25T12:01:42.233730046Z"
+generated: "2027-01-01T19:54:48.396729712Z"
