@@ -3038,6 +3038,29 @@ entries:
     version: 0.0.0
   material-tracing-server:
   - apiVersion: v2
+    appVersion: 0.1.1
+    created: "2027-01-02T08:43:21.564034813Z"
+    dependencies:
+    - name: fsarch-common
+      repository: file://../fsarch-common
+      version: 0.2.0
+    description: A Helm chart for deploying the fsarch material-tracing-server
+    digest: a56f190ced826419d8a8e4f84e329a26d0a9db1eae6b41b63986ec5444b2beaa
+    home: https://github.com/fsarch
+    keywords:
+    - fsarch
+    - material-tracing
+    - material-tracing-server
+    maintainers:
+    - name: fsarch
+    name: material-tracing-server
+    sources:
+    - https://github.com/fsarch/material-tracing-server
+    type: application
+    urls:
+    - https://github.com/fsarch/helm-charts/releases/download/material-tracing-server-0.1.1/material-tracing-server-0.1.1.tgz
+    version: 0.1.1
+  - apiVersion: v2
     appVersion: 0.1.0
     created: "2026-10-23T07:44:01.926890185Z"
     dependencies:
@@ -4085,4 +4108,4 @@ entries:
     urls:
     - https://github.com/fsarch/helm-charts/releases/download/tile-render-server-0.0.0/tile-render-server-0.0.0.tgz
     version: 0.0.0
-generated: "2027-01-01T19:54:48.396729712Z"
+generated: "2027-01-02T08:43:21.564278757Z"
